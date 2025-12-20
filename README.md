@@ -57,3 +57,33 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+
+
+### Tabla: `vehiculos`
+
+| Campo          | Tipo        | Nullable | Descripción |
+|----------------|------------|----------|-------------|
+| placa          | int        | NO       | Número de placa del vehículo |
+| tipo           | char(10)   | NO       | Tipo de vehículo |
+| propietario    | char(100)  | SÍ       | Nombre del propietario |
+| observaciones  | text       | SÍ       | Observaciones adicionales |
+
+---
+
+### Tipos de Vehículo
+
+- Vehículos  
+- Camionetas  
+- Motocicletas  
+
+---
+
+### Eliminación de Registros
+
+Sí, se permite eliminar registros.  
+Esto se debe a que el sistema reemplaza el control en papel y mantiene únicamente los vehículos que se encuentran actualmente dentro.  
+Cuando un vehículo sale, el registro deja de ser necesario, lo que permite mantener la información clara, simple y fácil de manejar.
+
+##LINK DEL GIT
+https://github.com/irmasaquiza/parqueadero-laravel.git
